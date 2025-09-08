@@ -47,3 +47,20 @@ Example: 0.07 for 7% annual interest.
 * **initialAmount** _(number, required)_
 
 The amount of money already saved at the start. Must be a positive real number.
+
+#### Return 
+
+```json
+{
+    "contribution": 3842.27,
+    "totalContributed": 61476.37,
+    "totalInterest": 6523.63,
+    "params": {
+        "goalAmount": 100000,
+        "rangeType": "month",
+        "range": 16,
+        "annualInterestRate": 0.0773,
+        "initialAmount": 32000
+    }
+}
+```
